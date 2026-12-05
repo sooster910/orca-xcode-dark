@@ -1,0 +1,3 @@
+Xcode Dark Orca adaptations of WhiteVermouth/XcodeTheme (Zihan Ma).
+Upstream: https://github.com/WhiteVermouth/XcodeTheme/tree/375270e0a38c7e3a706b004accda29efdb56cd4f
+App/editor and terminal JSON adapted for Orca. Apache-2.0; see LICENSE.

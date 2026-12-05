@@ -1,0 +1,27 @@
+{
+  "manifestVersion": 2,
+  "execution": "data",
+  "id": "xcode-theme",
+  "name": "Xcode Dark",
+  "version": "0.1.0",
+  "engines": {
+    "orca": ">=1.4.291"
+  },
+  "license": "Apache-2.0",
+  "contributes": {
+    "themes": [
+      {
+        "id": "xcode-dark",
+        "title": "Xcode Dark",
+        "path": "xcode-dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "xcode-dark-terminal",
+        "title": "Xcode Dark Terminal",
+        "path": "xcode-dark-terminal.json"
+      }
+    ]
+  }
+}
