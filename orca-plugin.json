@@ -3,7 +3,7 @@
   "execution": "data",
   "id": "xcode-theme",
   "name": "Xcode Dark",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "engines": {
     "orca": ">=1.4.291"
   },
@@ -23,5 +23,24 @@
         "path": "xcode-dark-terminal.json"
       }
     ]
-  }
+  },
+  "description": "Xcode-inspired dark colors for the Orca app, code editor, and 16-color terminal.",
+  "cover": {
+    "path": "images/cover.webp",
+    "alt": "Xcode Dark in Orca showing Swift syntax colors and the ANSI terminal palette"
+  },
+  "screenshots": [
+    {
+      "path": "images/editor.webp",
+      "alt": "Swift editor showing highlighted keywords, types, strings, and color literals"
+    },
+    {
+      "path": "images/diff.webp",
+      "alt": "Orca Git diff showing a deleted and added line with intraline emphasis"
+    },
+    {
+      "path": "images/terminal.webp",
+      "alt": "Orca terminal showing standard and bright ANSI color swatches"
+    }
+  ]
 }
